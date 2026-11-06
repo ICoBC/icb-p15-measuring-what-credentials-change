@@ -1,0 +1,33 @@
+{
+  "course_id": "ICB-P15",
+  "repository": "icb-p15-measuring-what-credentials-change",
+  "repository_url": "https://github.com/ICoBC/icb-p15-measuring-what-credentials-change",
+  "title": "Measuring What Credentials Change",
+  "subtitle": "Evaluation basics for credential programmes.",
+  "version": "1.0.0",
+  "series": "Practitioner",
+  "skill": "Impact and evidence of value",
+  "level": "3",
+  "level_name": "Enable",
+  "stage": "A",
+  "stage_name": "Ability",
+  "alignment_code": "ICSF-IMPT-L3-A",
+  "badge_name": "Measuring What Credentials Change (Ability, L3)",
+  "hours": "8",
+  "language": "en-GB",
+  "licence": "CC BY 4.0",
+  "licensor": "International Council on Badges and Credentials e.V.",
+  "web": "https://academy.icobc.net/courses/icb-p15/",
+  "parts": [
+    "About this course",
+    "Logic models",
+    "Indicators",
+    "Data and privacy",
+    "Analysis basics",
+    "Reporting",
+    "Assessment and badge",
+    "Sources and further reading"
+  ],
+  "final_questions": 10,
+  "practice_questions": 20
+}
