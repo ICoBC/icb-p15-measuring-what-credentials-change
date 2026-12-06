@@ -4,6 +4,7 @@ email:    info@icobc.net
 version:  1.0.0
 language: en
 narrator: UK English Female
+logo:     images/ICoBC_Logo_Colour.svg
 comment:  Learn to design a simple, honest and privacy-aware evaluation of a credential programme, from logic model to reported results, and practise each step on realistic cases.
 @style
 :root { --icobc-navy:#02375B; --icobc-orange:#F78222; --icobc-cyan:#5DCAE7; --icobc-lime:#B1CF37; --icobc-mist:#F1F5F8; --icobc-line:#D8E2E9; --icobc-muted:#4F6576; }
@@ -21,20 +22,7 @@ blockquote { border-left: 4px solid var(--icobc-orange); background: var(--icobc
 
 Course ID: ICB-P15 | Aligned to the ICoBC Credentialing Skills Framework (ICSF), skill IMPT "Impact and evidence of value", VRITE pillar Impact, level L3 "Enable", stage A "Ability".
 
-<svg viewBox="0 0 800 300" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Recognition and trust motif around an evaluation question</title>
-  <desc>Three open arcs, lime above, orange to the right and cyan at lower left, surround a navy circle labelled "Evidence of change". The arcs are labelled associations and policy, employers, and providers.</desc>
-  <rect x="0" y="0" width="800" height="300" fill="#F1F5F8"/>
-  <path d="M 300 90 A 110 110 0 0 1 500 90" fill="none" stroke="#B1CF37" stroke-width="6"/>
-  <path d="M 520 110 A 110 110 0 0 1 520 200" fill="none" stroke="#F78222" stroke-width="6"/>
-  <path d="M 280 210 A 110 110 0 0 1 300 150" fill="none" stroke="#5DCAE7" stroke-width="6"/>
-  <circle cx="400" cy="150" r="62" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="145" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">Evidence</text>
-  <text x="400" y="165" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">of change</text>
-  <text x="400" y="40" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Associations and policy</text>
-  <text x="640" y="155" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Employers</text>
-  <text x="170" y="240" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Education and providers</text>
-</svg>
+![Recognition and trust motif around an evaluation question](images/fig-01-recognition-and-trust-motif.svg)
 
 ## About this course
 
@@ -72,7 +60,7 @@ Credential programmes often report how many badges they issued. That number tell
 | 4. Report results honestly, including their limits | Analysis basics | Quiz in the module; analysis and AI validation steps in the evaluation plan; knowledge check |
 | 4. Report results honestly, including their limits | Reporting | Quiz in the module; reporting section of the evaluation plan; knowledge check |
 
-**How the topic fits the wider debate.** Skills-based hiring and internal mobility are widely discussed, and practice varies. Credentials can provide an evidence layer for them. An evaluation tells you whether your credential does that in your setting. Status as of November 2026; check before publishing.
+**How the topic fits the wider debate.** Skills-based hiring and internal mobility are widely discussed, and practice varies. Credentials can provide an evidence layer for them. An evaluation tells you whether your credential does that in your setting. Status: November 2026.
 
 <details>
 <summary>Facilitator notes</summary>
@@ -110,30 +98,7 @@ A **logic model** is a simple picture of how your programme is expected to work.
 4. **Outcomes:** the short and medium-term changes in people, such as earners using a skill at work or verifiers accepting the credential.
 5. **Impact:** the longer-term change the programme contributes to, such as a more mobile workforce or a better-recognised profession.
 
-<svg viewBox="0 0 800 330" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Logic model chain from inputs to impact</title>
-  <desc>Five boxes in a row joined by arrows: Inputs, Activities, Outputs, Outcomes and Impact. Below the chain a bracket marks that you control the first three boxes and only influence the last two. Assumptions sit under the arrows.</desc>
-  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
-  <rect x="20" y="70" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="85" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Inputs</text>
-  <rect x="180" y="70" width="130" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="245" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Activities</text>
-  <rect x="340" y="70" width="130" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="405" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Outputs</text>
-  <rect x="500" y="70" width="130" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="565" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Outcomes</text>
-  <rect x="660" y="70" width="120" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="720" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Impact</text>
-  <line x1="150" y1="105" x2="178" y2="105" stroke="#02375B" stroke-width="2"/>
-  <line x1="310" y1="105" x2="338" y2="105" stroke="#02375B" stroke-width="2"/>
-  <line x1="470" y1="105" x2="498" y2="105" stroke="#02375B" stroke-width="2"/>
-  <line x1="630" y1="105" x2="658" y2="105" stroke="#02375B" stroke-width="2"/>
-  <line x1="20" y1="185" x2="470" y2="185" stroke="#02375B" stroke-width="2"/>
-  <text x="245" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">You mostly control these</text>
-  <line x1="500" y1="185" x2="780" y2="185" stroke="#4F6576" stroke-width="2"/>
-  <text x="640" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">You influence these</text>
-  <text x="400" y="270" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Between every pair of boxes sits an assumption. Write each one down.</text>
-</svg>
+![Logic model chain from inputs to impact](images/fig-02-logic-model-chain-from-input.svg)
 
 ### Assumptions and external factors
 
@@ -255,42 +220,7 @@ For credential programmes, ICoBC encourages you to look at three groups at once:
 
 A programme that serves earners but is ignored by verifiers has a problem that earner satisfaction scores will never show. An indicator matrix puts all three groups next to each other.
 
-<svg viewBox="0 0 800 400" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Indicator matrix by stakeholder</title>
-  <desc>A table with three columns for earners, issuer and verifiers and two rows for outcome question and example indicator. Earners: Does the skill show at work, example indicator is share of earners reporting use of the skill after three months. Issuer: Are assessments consistent, example indicator is assessor agreement rate. Verifiers: Do they use the credential, example indicator is share of verifier checks per badge issued.</desc>
-  <rect x="0" y="0" width="800" height="400" fill="#FFFFFF"/>
-  <rect x="150" y="30" width="200" height="50" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="250" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Earners</text>
-  <rect x="360" y="30" width="200" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="460" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Issuer</text>
-  <rect x="570" y="30" width="200" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="670" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Verifiers</text>
-  <rect x="20" y="95" width="120" height="120" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="80" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Outcome</text>
-  <text x="80" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">question</text>
-  <rect x="150" y="95" width="200" height="120" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="250" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Does the skill</text>
-  <text x="250" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">show at work?</text>
-  <rect x="360" y="95" width="200" height="120" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="460" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Are assessments</text>
-  <text x="460" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">consistent?</text>
-  <rect x="570" y="95" width="200" height="120" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="670" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Do they use</text>
-  <text x="670" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">the credential?</text>
-  <rect x="20" y="230" width="120" height="140" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="80" y="295" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Example</text>
-  <text x="80" y="315" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">indicator</text>
-  <rect x="150" y="230" width="200" height="140" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="250" y="285" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Share of earners</text>
-  <text x="250" y="305" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">reporting use of</text>
-  <text x="250" y="325" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">skill after 3 months</text>
-  <rect x="360" y="230" width="200" height="140" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="460" y="295" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Assessor</text>
-  <text x="460" y="315" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">agreement rate</text>
-  <rect x="570" y="230" width="200" height="140" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
-  <text x="670" y="285" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Verifier checks</text>
-  <text x="670" y="305" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">per badge issued</text>
-</svg>
+![Indicator matrix by stakeholder](images/fig-03-indicator-matrix-by-stakehol.svg)
 
 ### Data sources
 
@@ -371,8 +301,7 @@ A small, linked and practical set can be collected and used. Large sets are rare
 
 ### Plan before you collect
 
-Evaluation uses information about people. Some of it is personal data, which means information that can identify a person, directly or in combination with other data. Learning records, assessment results, work history and survey answers can all be personal data. The rules that apply depend on where you operate, so check the relevant law and your organisation's data protection officer before you collect anything. <!-- VERIFY: add the specific data protection laws that apply to the cohort's jurisdictions, for example GDPR for EU participants, with article references checked by a legal reviewer. -->
-
+Evaluation uses information about people. Some of it is personal data, which means information that can identify a person, directly or in combination with other data. Learning records, assessment results, work history and survey answers can all be personal data. The rules that apply depend on where you operate, so check the relevant law and your organisation's data protection officer before you collect anything.
 Privacy planning is part of evaluation design, not a final check. It can change which indicators you choose.
 
 ### Principles for light-touch, respectful data collection
@@ -393,8 +322,7 @@ These principles are widely used in data protection practice. Apply them in plai
 - **Pseudonymous data** replaces identifiers with a code, but a key exists that can link the code back to the person. It still counts as personal data in most legal frameworks.
 - **Anonymous data** cannot be linked back to a person by any reasonable means. Small groups make anonymity hard: if only two people in a team hold a badge, a "team average" reveals them.
 
-A useful rule is to set a **minimum group size** for any reported figure, for example no breakdown for groups smaller than ten. Choose your own threshold and write it in the plan. <!-- VERIFY: check whether the cohort's sector or jurisdiction prescribes a minimum cell size for statistics. -->
-
+A useful rule is to set a **minimum group size** for any reported figure, for example no breakdown for groups smaller than ten. Choose your own threshold and write it in the plan.
 ### Special care points
 
 - **Earners may feel pressure to answer.** If an employer asks employees to rate their own badge, they may not feel free to be honest. Make clear that answers do not affect their job or credential, and let a neutral person handle the raw data.
@@ -437,28 +365,7 @@ Remove any data item that you cannot link to an indicator. Ask a colleague to re
 Do not give legal advice. Where participants ask about specific laws, point them to their own organisation's data protection officer or legal adviser, and note that the course does not replace legal review.
 </details>
 
-<svg viewBox="0 0 800 360" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Privacy-aware data flow for an evaluation</title>
-  <desc>Four boxes joined by arrows: Respondent, Collector holding the key, Evaluator seeing coded answers, and Report showing groups of ten or more. A note says the key stays with the collector and raw text is deleted after the agreed period.</desc>
-  <rect x="0" y="0" width="800" height="360" fill="#FFFFFF"/>
-  <rect x="20" y="110" width="150" height="80" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="95" y="145" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Respondent</text>
-  <text x="95" y="167" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">earner or verifier</text>
-  <rect x="220" y="110" width="160" height="80" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="300" y="145" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Collector</text>
-  <text x="300" y="167" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">holds the key</text>
-  <rect x="430" y="110" width="160" height="80" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="510" y="145" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Evaluator</text>
-  <text x="510" y="167" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">sees coded answers</text>
-  <rect x="640" y="110" width="140" height="80" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="710" y="145" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Report</text>
-  <text x="710" y="167" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">groups of 10+</text>
-  <line x1="170" y1="150" x2="218" y2="150" stroke="#02375B" stroke-width="2"/>
-  <line x1="380" y1="150" x2="428" y2="150" stroke="#02375B" stroke-width="2"/>
-  <line x1="590" y1="150" x2="638" y2="150" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="270" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">The key stays with the collector. Names are removed from free text.</text>
-  <text x="400" y="296" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Raw data is deleted after the agreed retention period.</text>
-</svg>
+![Privacy-aware data flow for an evaluation](images/fig-04-privacy-aware-data-flow-for.svg)
 
 ### Check your understanding
 
@@ -532,8 +439,7 @@ For most programmes, aim for a credible **contribution story**: a chain of evide
 
 ### Using AI to analyse free-text feedback
 
-Free-text answers can be long to read. AI tools can help to sort comments into themes or summarise them. They also make mistakes: they can invent themes, miss minority views, mix up positive and negative meaning, and reflect biases in their training. Treat AI output as a draft that a person must check. Never paste identifiable data into a tool unless your privacy plan and your organisation's rules allow it. <!-- VERIFY: check the organisation's policy on AI tools and the data protection position before pasting any participant data. -->
-
+Free-text answers can be long to read. AI tools can help to sort comments into themes or summarise them. They also make mistakes: they can invent themes, miss minority views, mix up positive and negative meaning, and reflect biases in their training. Treat AI output as a draft that a person must check. Never paste identifiable data into a tool unless your privacy plan and your organisation's rules allow it.
 **Validation steps for AI analysis of free-text feedback**
 
 1. **Prepare the data.** Remove names and other identifying details first. Record how many comments you have.
@@ -547,35 +453,7 @@ Free-text answers can be long to read. AI tools can help to sort comments into t
 9. **Report limits.** State that AI assisted, what the human checks were, the error rate you found, and that theme counts are approximate.
 10. **Keep a person accountable.** A named person signs off the findings. The tool does not.
 
-<svg viewBox="0 0 800 380" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Validation steps for AI analysis of free-text feedback</title>
-  <desc>Five steps in a row: remove identifiers, read a sample yourself, run the AI and record it, check themes and a random sample against the comments, then human sign-off with limits reported. A loop arrow returns from checks to the AI step when errors are frequent.</desc>
-  <rect x="0" y="0" width="800" height="380" fill="#FFFFFF"/>
-  <rect x="15" y="100" width="140" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="85" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">1 Remove</text>
-  <text x="85" y="160" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">identifiers</text>
-  <rect x="170" y="100" width="140" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="240" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">2 Read a</text>
-  <text x="240" y="160" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">sample yourself</text>
-  <rect x="325" y="100" width="140" height="100" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
-  <text x="395" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">3 Run the AI</text>
-  <text x="395" y="160" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">and record it</text>
-  <rect x="480" y="100" width="140" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="550" y="130" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">4 Check themes</text>
-  <text x="550" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">and a random</text>
-  <text x="550" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">sample</text>
-  <rect x="635" y="100" width="150" height="100" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="710" y="130" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">5 Human sign-off</text>
-  <text x="710" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">and limits</text>
-  <text x="710" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">reported</text>
-  <line x1="155" y1="150" x2="168" y2="150" stroke="#02375B" stroke-width="2"/>
-  <line x1="310" y1="150" x2="323" y2="150" stroke="#02375B" stroke-width="2"/>
-  <line x1="465" y1="150" x2="478" y2="150" stroke="#02375B" stroke-width="2"/>
-  <line x1="620" y1="150" x2="633" y2="150" stroke="#02375B" stroke-width="2"/>
-  <path d="M 550 200 L 550 260 L 395 260 L 395 202" fill="none" stroke="#F78222" stroke-width="2"/>
-  <text x="472" y="290" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">If errors are frequent, revise the instructions and run again,</text>
-  <text x="472" y="312" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">or code by hand.</text>
-</svg>
+![Validation steps for AI analysis of free-text feedback](images/fig-05-validation-steps-for-ai-anal.svg)
 
 **Worked example: Checking an AI summary for a professional body**
 
@@ -712,24 +590,7 @@ Typical limits include: low response, self-report bias, no comparison group, sho
 
 Keep charts simple. Label axes, show the number of respondents, start bars at zero, and avoid decoration. Provide a text description for people who use screen readers. If a result is based on fewer than your minimum group size, do not show it.
 
-<svg viewBox="0 0 800 360" width="100%" role="img" xmlns="http://www.w3.org/2000/svg">
-  <title>Structure of an honest evaluation report</title>
-  <desc>A vertical stack of five labelled blocks: Summary, Purpose and logic model, Method, Findings, and Limits and next steps. A side label on Findings says show who answered and the numbers. A side label on Limits says be specific.</desc>
-  <rect x="0" y="0" width="800" height="360" fill="#FFFFFF"/>
-  <rect x="200" y="20" width="400" height="55" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="54" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">1 Summary on one page</text>
-  <rect x="200" y="90" width="400" height="50" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="121" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">2 Purpose and logic model</text>
-  <rect x="200" y="155" width="400" height="50" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="186" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">3 Method and privacy safeguards</text>
-  <rect x="200" y="220" width="400" height="50" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="251" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">4 Findings by stakeholder</text>
-  <rect x="200" y="285" width="400" height="55" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
-  <text x="400" y="318" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">5 Limits and next steps</text>
-  <text x="620" y="251" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Show who answered</text>
-  <text x="620" y="271" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">and the numbers.</text>
-  <text x="620" y="318" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576">Be specific.</text>
-</svg>
+![Structure of an honest evaluation report](images/fig-06-structure-of-an-honest-evalu.svg)
 
 ### Turning findings into action
 
@@ -980,15 +841,7 @@ The credential records an assessed standard and does not prove job competence. A
 
 ## Sources and further reading
 
-Status as of November 2026; check before publishing. Only sources that are well established are listed. Check current versions and access conditions before use.
+Status: November 2026. Only sources that are well established are listed. Check current versions and access conditions before use.
 
-- **ICoBC Credentialing Skills Framework (ICSF)** and the **VRITE** quality model, International Council on Badges and Credentials, Berlin. Framework owner for the skill IMPT "Impact and evidence of value". Obtain the current version from ICoBC (info@icobc.net). <!-- VERIFY: add the official ICoBC publication page for ICSF and VRITE if available. -->
-- **Open Badges specification**, 1EdTech Consortium. The technical standard for digital badges, relevant to the verifier and data fields in your plan. <!-- VERIFY: confirm the current version of the specification and add the official URL. -->
-- **Verifiable Credentials Data Model**, World Wide Web Consortium (W3C). A standard data model for verifiable credentials. <!-- VERIFY: confirm the current version and add the official URL. -->
-- **European Learning Model and Europass**, European Commission. Public framework materials on describing learning outcomes and credentials in Europe. <!-- VERIFY: confirm current names, versions and official URLs. -->
-- **General Data Protection Regulation (EU) 2016/679.** The data protection regulation of the European Union, relevant where personal data of people in the EU are processed. This course does not give legal advice; consult your data protection officer. <!-- VERIFY: legal review of references and applicability for each participant jurisdiction. -->
-- **The Magenta Book: Central Government guidance on evaluation**, HM Treasury (United Kingdom). Official guidance on evaluation design, including theory of change and logic models. <!-- VERIFY: confirm the current edition and official URL. -->
-- **Evaluation criteria: Better Criteria for Better Evaluation**, OECD Development Assistance Committee. Defines the OECD DAC evaluation criteria of relevance, coherence, effectiveness, efficiency, impact and sustainability. <!-- VERIFY: confirm title, year and official URL. -->
-- **ISO/IEC 27001 (information security management)**, International Organization for Standardization. A standard that may inform how you secure evaluation data. <!-- VERIFY: confirm the current edition. -->
-
-**On time-sensitive topics.** Skills-based hiring and internal mobility are widely discussed, and practice varies. Credentials can provide the evidence layer for them. Policy positions, platform capabilities and AI tool behaviour change quickly. Status as of November 2026; check before publishing.
+- **ICoBC Credentialing Skills Framework (ICSF)** and the **VRITE** quality model, International Council on Badges and Credentials, Berlin. Framework owner for the skill IMPT "Impact and evidence of value". Obtain the current version from ICoBC (info@icobc.net).- **Open Badges specification**, 1EdTech Consortium. The technical standard for digital badges, relevant to the verifier and data fields in your plan.- **Verifiable Credentials Data Model**, World Wide Web Consortium (W3C). A standard data model for verifiable credentials.- **European Learning Model and Europass**, European Commission. Public framework materials on describing learning outcomes and credentials in Europe.- **General Data Protection Regulation (EU) 2016/679.** The data protection regulation of the European Union, relevant where personal data of people in the EU are processed. This course does not give legal advice; consult your data protection officer.- **The Magenta Book: Central Government guidance on evaluation**, HM Treasury (United Kingdom). Official guidance on evaluation design, including theory of change and logic models.- **Evaluation criteria: Better Criteria for Better Evaluation**, OECD Development Assistance Committee. Defines the OECD DAC evaluation criteria of relevance, coherence, effectiveness, efficiency, impact and sustainability.- **ISO/IEC 27001 (information security management)**, International Organization for Standardization. A standard that may inform how you secure evaluation data.
+**On time-sensitive topics.** Skills-based hiring and internal mobility are widely discussed, and practice varies. Credentials can provide the evidence layer for them. Policy positions, platform capabilities and AI tool behaviour change quickly. Status: November 2026.

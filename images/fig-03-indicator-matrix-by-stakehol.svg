@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="400" viewBox="0 0 800 400" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Indicator matrix by stakeholder</title>
+  <desc>A table with three columns for earners, issuer and verifiers and two rows for outcome question and example indicator. Earners: Does the skill show at work, example indicator is share of earners reporting use of the skill after three months. Issuer: Are assessments consistent, example indicator is assessor agreement rate. Verifiers: Do they use the credential, example indicator is share of verifier checks per badge issued.</desc>
+  <rect x="0" y="0" width="800" height="400" fill="#FFFFFF"/>
+  <rect x="150" y="30" width="200" height="50" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="250" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#FFFFFF" text-anchor="middle">Earners</text>
+  <rect x="360" y="30" width="200" height="50" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="460" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Issuer</text>
+  <rect x="570" y="30" width="200" height="50" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="670" y="62" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Verifiers</text>
+  <rect x="20" y="95" width="120" height="120" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="80" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Outcome</text>
+  <text x="80" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">question</text>
+  <rect x="150" y="95" width="200" height="120" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="250" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Does the skill</text>
+  <text x="250" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">show at work?</text>
+  <rect x="360" y="95" width="200" height="120" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="460" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Are assessments</text>
+  <text x="460" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">consistent?</text>
+  <rect x="570" y="95" width="200" height="120" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="670" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Do they use</text>
+  <text x="670" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">the credential?</text>
+  <rect x="20" y="230" width="120" height="140" rx="6" fill="#F1F5F8" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="80" y="295" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Example</text>
+  <text x="80" y="315" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">indicator</text>
+  <rect x="150" y="230" width="200" height="140" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="250" y="285" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Share of earners</text>
+  <text x="250" y="305" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">reporting use of</text>
+  <text x="250" y="325" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">skill after 3 months</text>
+  <rect x="360" y="230" width="200" height="140" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="460" y="295" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Assessor</text>
+  <text x="460" y="315" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">agreement rate</text>
+  <rect x="570" y="230" width="200" height="140" rx="6" fill="#FFFFFF" stroke="#D8E2E9" stroke-width="2"/>
+  <text x="670" y="285" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">Verifier checks</text>
+  <text x="670" y="305" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">per badge issued</text>
+</svg>

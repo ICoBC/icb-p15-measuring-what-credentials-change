@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="380" viewBox="0 0 800 380" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Validation steps for AI analysis of free-text feedback</title>
+  <desc>Five steps in a row: remove identifiers, read a sample yourself, run the AI and record it, check themes and a random sample against the comments, then human sign-off with limits reported. A loop arrow returns from checks to the AI step when errors are frequent.</desc>
+  <rect x="0" y="0" width="800" height="380" fill="#FFFFFF"/>
+  <rect x="15" y="100" width="140" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="85" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">1 Remove</text>
+  <text x="85" y="160" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">identifiers</text>
+  <rect x="170" y="100" width="140" height="100" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="240" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">2 Read a</text>
+  <text x="240" y="160" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">sample yourself</text>
+  <rect x="325" y="100" width="140" height="100" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="395" y="140" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">3 Run the AI</text>
+  <text x="395" y="160" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">and record it</text>
+  <rect x="480" y="100" width="140" height="100" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="550" y="130" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">4 Check themes</text>
+  <text x="550" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">and a random</text>
+  <text x="550" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">sample</text>
+  <rect x="635" y="100" width="150" height="100" rx="6" fill="#02375B" stroke="#02375B" stroke-width="2"/>
+  <text x="710" y="130" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">5 Human sign-off</text>
+  <text x="710" y="150" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">and limits</text>
+  <text x="710" y="170" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#FFFFFF" text-anchor="middle">reported</text>
+  <line x1="155" y1="150" x2="168" y2="150" stroke="#02375B" stroke-width="2"/>
+  <line x1="310" y1="150" x2="323" y2="150" stroke="#02375B" stroke-width="2"/>
+  <line x1="465" y1="150" x2="478" y2="150" stroke="#02375B" stroke-width="2"/>
+  <line x1="620" y1="150" x2="633" y2="150" stroke="#02375B" stroke-width="2"/>
+  <path d="M 550 200 L 550 260 L 395 260 L 395 202" fill="none" stroke="#F78222" stroke-width="2"/>
+  <text x="472" y="290" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">If errors are frequent, revise the instructions and run again,</text>
+  <text x="472" y="312" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">or code by hand.</text>
+</svg>

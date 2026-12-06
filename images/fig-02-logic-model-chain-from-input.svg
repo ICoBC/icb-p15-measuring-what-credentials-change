@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="330" viewBox="0 0 800 330" role="img" xmlns="http://www.w3.org/2000/svg">
+  <title>Logic model chain from inputs to impact</title>
+  <desc>Five boxes in a row joined by arrows: Inputs, Activities, Outputs, Outcomes and Impact. Below the chain a bracket marks that you control the first three boxes and only influence the last two. Assumptions sit under the arrows.</desc>
+  <rect x="0" y="0" width="800" height="330" fill="#FFFFFF"/>
+  <rect x="20" y="70" width="130" height="70" rx="6" fill="#F1F5F8" stroke="#02375B" stroke-width="2"/>
+  <text x="85" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Inputs</text>
+  <rect x="180" y="70" width="130" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="245" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Activities</text>
+  <rect x="340" y="70" width="130" height="70" rx="6" fill="#5DCAE7" stroke="#02375B" stroke-width="2"/>
+  <text x="405" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Outputs</text>
+  <rect x="500" y="70" width="130" height="70" rx="6" fill="#B1CF37" stroke="#02375B" stroke-width="2"/>
+  <text x="565" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Outcomes</text>
+  <rect x="660" y="70" width="120" height="70" rx="6" fill="#F78222" stroke="#02375B" stroke-width="2"/>
+  <text x="720" y="110" font-family="Open Sans, Arial, sans-serif" font-size="16" fill="#02375B" text-anchor="middle">Impact</text>
+  <line x1="150" y1="105" x2="178" y2="105" stroke="#02375B" stroke-width="2"/>
+  <line x1="310" y1="105" x2="338" y2="105" stroke="#02375B" stroke-width="2"/>
+  <line x1="470" y1="105" x2="498" y2="105" stroke="#02375B" stroke-width="2"/>
+  <line x1="630" y1="105" x2="658" y2="105" stroke="#02375B" stroke-width="2"/>
+  <line x1="20" y1="185" x2="470" y2="185" stroke="#02375B" stroke-width="2"/>
+  <text x="245" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#02375B" text-anchor="middle">You mostly control these</text>
+  <line x1="500" y1="185" x2="780" y2="185" stroke="#4F6576" stroke-width="2"/>
+  <text x="640" y="215" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">You influence these</text>
+  <text x="400" y="270" font-family="Open Sans, Arial, sans-serif" font-size="14" fill="#4F6576" text-anchor="middle">Between every pair of boxes sits an assumption. Write each one down.</text>
+</svg>
